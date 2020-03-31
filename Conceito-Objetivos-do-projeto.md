@@ -1,4 +1,4 @@
-This or That Game
+## This or That Game
 A game in which the user can select their favorite image between two choices.
 (Some) User Stories
 User can create an account and upload images to her dashboard.
